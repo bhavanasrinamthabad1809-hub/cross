@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c226etc72dcyq"]
+
+[ext_resource type="Texture2D" uid="uid://m0vnk44hgr45" path="res://Images/Car/Wheel.png" id="1_hm1pg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hx3la"]
+radius = 64.815125
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=534379276 groups=["player"]]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=422695178]
+position = Vector2(-107, -65)
+scale = Vector2(0.87499994, 0.9375)
+texture = ExtResource("1_hm1pg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1599418024]
+position = Vector2(-104, -66)
+shape = SubResource("CircleShape2D_hx3la")

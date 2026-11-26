@@ -25,6 +25,10 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
+[global_group]
+
+player=""
+
 [input]
 
 right={
@@ -57,5 +61,5 @@ jump={
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
-environment/defaults/default_clear_color=Color(0.11623929, 0.2684826, 0.55158055, 1)
+environment/defaults/default_clear_color=Color(0.45769918, 0.5961674, 0.99207395, 1)
 environment/size/viewport_height=648
