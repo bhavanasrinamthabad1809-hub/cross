@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bofd2fxytlri4"
-path="res://.godot/imported/RedCar.png-b00a088535fd44f057305bae531d0a64.ctex"
+uid="uid://cvkeml5pgu7ia"
+path="res://.godot/imported/Terrain (16x16).png-24e4971e97cc417566882d4f2d3fe45b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/Car/RedCar.png"
-dest_files=["res://.godot/imported/RedCar.png-b00a088535fd44f057305bae531d0a64.ctex"]
+source_file="res://Terrain/Terrain (16x16).png"
+dest_files=["res://.godot/imported/Terrain (16x16).png-24e4971e97cc417566882d4f2d3fe45b.ctex"]
 
 [params]
 

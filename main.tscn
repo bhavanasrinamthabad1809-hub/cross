@@ -1,29 +1,3 @@
 [gd_scene format=3 uid="uid://c6ho1ag01o3j1"]
 
-[ext_resource type="PackedScene" uid="uid://c226etc72dcyq" path="res://scenes/wheel.tscn" id="1_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://bofd2fxytlri4" path="res://Images/Car/RedCar.png" id="1_ig7tw"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_reheo"]
-size = Vector2(485, 157)
-
-[node name="player" type="RigidBody2D" unique_id=73034392 groups=["player"]]
-position = Vector2(11, 0)
-
-[node name="wheelholder" type="PinJoint2D" parent="." unique_id=771275244]
-node_a = NodePath("..")
-node_b = NodePath("wheel")
-
-[node name="wheel" parent="wheelholder" unique_id=534379276 instance=ExtResource("1_0xm2m")]
-position = Vector2(-80, 116)
-
-[node name="wheel2" parent="wheelholder" unique_id=1506568995 instance=ExtResource("1_0xm2m")]
-position = Vector2(197, 120)
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1223653873]
-position = Vector2(-29.000004, -36.000004)
-scale = Vector2(1.0585938, 0.8984375)
-texture = ExtResource("1_ig7tw")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1758283920]
-position = Vector2(-31.5, -22.5)
-shape = SubResource("RectangleShape2D_reheo")
+[node name="main" type="Node2D" unique_id=95824340]

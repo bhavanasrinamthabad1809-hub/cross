@@ -11,7 +11,6 @@ config_version=5
 [application]
 
 config/name="cross"
-run/main_scene="uid://c6ho1ag01o3j1"
 config/features=PackedStringArray("4.7", "Mobile")
 
 [display]
@@ -61,5 +60,4 @@ jump={
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
-environment/defaults/default_clear_color=Color(0.45769918, 0.5961674, 0.99207395, 1)
 environment/size/viewport_height=648
