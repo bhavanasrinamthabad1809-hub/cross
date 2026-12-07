@@ -2,9 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://dksg3o30gsgtd" path="res://musk dude.png" id="1_nrcqd"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hx3la"]
-radius = 49.0
-height = 178.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hx3la"]
+size = Vector2(106, 145)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=707100644]
 
@@ -14,5 +13,5 @@ scale = Vector2(4.1289063, 4.4335938)
 texture = ExtResource("1_nrcqd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=74829567]
-position = Vector2(-10, 24)
-shape = SubResource("CapsuleShape2D_hx3la")
+position = Vector2(-7, 28)
+shape = SubResource("RectangleShape2D_hx3la")

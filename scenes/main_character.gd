@@ -1,16 +1,14 @@
 
+
 extends CharacterBody2D
 
-
 @export var speed: float = 250.0
-@export var jump_velocity: float = -450.0
+@export var jump_velocity: float = -1800.0
+
+var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
 
 
-var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
-
-@export var fall_limit_y: float = 700.0
-
-func _physics_process(delta):
+func _physics_process(delta: float) -> void:
 
 	
 	if not is_on_floor():
@@ -22,11 +20,7 @@ func _physics_process(delta):
 
 	
 	var direction = Input.get_axis("ui_left", "ui_right")
-
 	velocity.x = direction * speed
 
 	
 	move_and_slide()
-	
-	if global_position.y > fall_limit_y:
-			get_tree().reload_current_scene()
