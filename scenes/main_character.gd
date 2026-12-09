@@ -3,7 +3,7 @@
 extends CharacterBody2D
 
 @export var speed: float = 250.0
-@export var jump_velocity: float = -1800.0
+@export var jump_velocity: float = -1500.0
 
 var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
 
