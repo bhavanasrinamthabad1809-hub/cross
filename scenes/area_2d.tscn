@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://cjb67hn8ml1i4"]
+[gd_scene format=3 uid="uid://btgxwoxmqjnri"]
 
-[ext_resource type="Texture2D" uid="uid://ds51n24oje4gk" path="res://Pixelated yellow star, Minecraft Super Mario Bros_ Pixel art, pixel art, text, super Mario Bros, symmetry png.png" id="1_gf172"]
+[ext_resource type="Texture2D" uid="uid://ds51n24oje4gk" path="res://Pixelated yellow star, Minecraft Super Mario Bros_ Pixel art, pixel art, text, super Mario Bros, symmetry png.png" id="1_svk5y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ie4gt"]
 size = Vector2(152, 89)
@@ -10,7 +10,7 @@ size = Vector2(152, 89)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=113177821]
 position = Vector2(299.99997, 66)
 scale = Vector2(0.4704484, 0.27897727)
-texture = ExtResource("1_gf172")
+texture = ExtResource("1_svk5y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1758543917]
 position = Vector2(300, 61.5)
