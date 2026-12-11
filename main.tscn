@@ -243,17 +243,17 @@ texture_filter = 1
 anchors_preset = -1
 anchor_right = 1.9900001
 anchor_bottom = 1.0
-offset_left = -13.0
-offset_top = -3.0
-offset_right = 2702.1997
-offset_bottom = 3.0
+offset_left = -16.0
+offset_top = -24.0
+offset_right = 2699.1997
+offset_bottom = -18.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_h2yge")
 
 [node name="player" parent="." unique_id=707100644 instance=ExtResource("3_1bvp3")]
 z_index = 1
-position = Vector2(185, 477)
+position = Vector2(859, 433)
 script = ExtResource("4_lquwl")
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=1699740047]
@@ -268,7 +268,7 @@ layer_0/tile_data = PackedInt32Array(-65536, 786432, 4, -65535, 851968, 4, -6553
 layer_1/name = "Layer1"
 
 [node name="star" parent="." unique_id=1791663683 instance=ExtResource("5_lquwl")]
-position = Vector2(506, 178)
+position = Vector2(503, 175)
 script = ExtResource("6_272bh")
 
 [node name="finish" parent="." unique_id=1893048392 instance=ExtResource("6_7mycd")]

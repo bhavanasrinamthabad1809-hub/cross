@@ -14,6 +14,10 @@ config/name="cross"
 run/main_scene="uid://c6ho1ag01o3j1"
 config/features=PackedStringArray("4.7", "Mobile")
 
+[autoload]
+
+Game="*uid://bma7t1lfujyfs"
+
 [display]
 
 window/size/viewport_width=1920
