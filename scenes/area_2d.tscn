@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://btgxwoxmqjnri"]
 
-[ext_resource type="Texture2D" uid="uid://ds51n24oje4gk" path="res://Pixelated yellow star, Minecraft Super Mario Bros_ Pixel art, pixel art, text, super Mario Bros, symmetry png.png" id="1_svk5y"]
+[ext_resource type="Texture2D" uid="uid://ds51n24oje4gk" path="res://star.png" id="1_svk5y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ie4gt"]
 size = Vector2(152, 89)

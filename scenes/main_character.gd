@@ -24,18 +24,3 @@ func _physics_process(delta: float) -> void:
 	velocity.x = direction * speed
 
 	move_and_slide()
-
-func add_star() -> void:
-	Game.stars += 1
-	print("stars: ", Game.stars)
-
-
-func take_damage() -> void:
-	Game.health -= 1
-	print("hearts left: ", Game.health)
-
-	if Game.health <= 0:
-		Game.call_deferred("reset_game")
-	else:
-		global_position = start_position
-		velocity = Vector2.ZERO
