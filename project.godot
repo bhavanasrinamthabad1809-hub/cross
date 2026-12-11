@@ -17,6 +17,7 @@ config/features=PackedStringArray("4.7", "Mobile")
 [autoload]
 
 GameState="*uid://hksaau42cimy"
+MusicPlayer="*uid://dcaum2n8hal0q"
 
 [display]
 

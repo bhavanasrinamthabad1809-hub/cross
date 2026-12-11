@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dcaum2n8hal0q"]
+
+[ext_resource type="Script" uid="uid://cpureqh5khscb" path="res://levels/musicplayer.gd" id="1_ieqed"]
+[ext_resource type="AudioStream" uid="uid://bg2ukasvfumq7" path="res://strawberry sound.wav" id="2_iybn3"]
+[ext_resource type="AudioStream" uid="uid://bjrja487k11gs" path="res://cyberwave-orchestra-puzzle-game-bright-casual-video-game-music-249202.mp3" id="3_aqpp6"]
+
+[node name="MusicPlayer" type="Node" unique_id=1759900200]
+script = ExtResource("1_ieqed")
+
+[node name="CollectSound" type="AudioStreamPlayer2D" parent="." unique_id=179660580]
+stream = ExtResource("2_iybn3")
+autoplay = true
+
+[node name="totalgameplayer" type="AudioStreamPlayer2D" parent="." unique_id=1068528674]
+texture_filter = 1
+stream = ExtResource("3_aqpp6")
+autoplay = true
+parameters/looping = true
+
+[node name="FinishSound" type="AudioStreamPlayer2D" parent="." unique_id=1919042194]
+autoplay = true
