@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://duihjs03rr3bd"]
+
+[ext_resource type="Script" uid="uid://d6afixuupjs7" path="res://fallzone.gd" id="1_wrye8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox4o7"]
+size = Vector2(6483, 60.5)
+
+[node name="fallzone" type="Area2D" unique_id=417232545]
+script = ExtResource("1_wrye8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=528845968]
+z_index = -1
+position = Vector2(3241.5, 1021)
+shape = SubResource("RectangleShape2D_ox4o7")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -13,5 +13,5 @@ scale = Vector2(0.45176637, 0.3987772)
 texture = ExtResource("1_yp4eo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1312091445]
-position = Vector2(182, 102)
+position = Vector2(170, 98)
 shape = SubResource("RectangleShape2D_ie4gt")

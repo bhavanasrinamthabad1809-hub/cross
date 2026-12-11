@@ -6,7 +6,6 @@ extends CharacterBody2D
 var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
 var start_position = Vector2.ZERO
 
-
 func _ready() -> void:
 	add_to_group("player")
 	start_position = global_position

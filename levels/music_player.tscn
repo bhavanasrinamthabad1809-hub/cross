@@ -11,7 +11,7 @@ script = ExtResource("1_ieqed")
 stream = ExtResource("2_iybn3")
 autoplay = true
 
-[node name="totalgameplayer" type="AudioStreamPlayer2D" parent="." unique_id=1068528674]
+[node name="BGM" type="AudioStreamPlayer2D" parent="." unique_id=1068528674]
 texture_filter = 1
 stream = ExtResource("3_aqpp6")
 autoplay = true
