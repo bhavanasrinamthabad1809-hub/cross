@@ -14,16 +14,16 @@ config/name="cross"
 run/main_scene="uid://c6ho1ag01o3j1"
 config/features=PackedStringArray("4.7", "Mobile")
 
+[autoload]
+
+GameState="*uid://hksaau42cimy"
+
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-
-[editor_plugins]
-
-enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [global_group]
 

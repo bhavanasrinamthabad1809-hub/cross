@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://b1plnjxkitcwe" path="res://scenes/main_character.gd" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://b2yuinm5x3vgs" path="res://finish.tscn" id="6_7mycd"]
 [ext_resource type="PackedScene" uid="uid://c2fgmvj2ju8an" path="res://scenes/star.tscn" id="6_272bh"]
+[ext_resource type="Script" uid="uid://d6afixuupjs7" path="res://fallzone.gd" id="7_272bh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("3_lquwl")
@@ -234,7 +235,10 @@ texture = ExtResource("3_lquwl")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_1bvp3")
 
-[node name="Node" type="Node" unique_id=809584494]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox4o7"]
+size = Vector2(6483, 60.5)
+
+[node name="level1" type="Node" unique_id=809584494]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1700973845]
 z_index = -1
@@ -331,3 +335,13 @@ position = Vector2(629, 334)
 
 [node name="star4" parent="." unique_id=1867112546 instance=ExtResource("6_272bh")]
 position = Vector2(1489, 98)
+
+[node name="fallzone" type="Area2D" parent="." unique_id=1573551335]
+script = ExtResource("7_272bh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fallzone" unique_id=1085402909]
+z_index = -1
+position = Vector2(3241.5, 1021)
+shape = SubResource("RectangleShape2D_ox4o7")
+
+[connection signal="body_entered" from="fallzone" to="fallzone" method="_on_body_entered"]
