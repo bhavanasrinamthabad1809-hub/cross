@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2a5bt1hoo7sl"
-path="res://.godot/imported/crossed racing flag in pixel art style.png-df5fba24326d9b29a4cadf1f7b0b662b.ctex"
+path="res://.godot/imported/finishflag.png-924cf6f4604590aa4b14e27ba02c95bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://crossed racing flag in pixel art style.png"
-dest_files=["res://.godot/imported/crossed racing flag in pixel art style.png-df5fba24326d9b29a4cadf1f7b0b662b.ctex"]
+source_file="res://finishflag.png"
+dest_files=["res://.godot/imported/finishflag.png-924cf6f4604590aa4b14e27ba02c95bb.ctex"]
 
 [params]
 

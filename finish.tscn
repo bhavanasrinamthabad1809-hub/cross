@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b2yuinm5x3vgs"]
+
+[ext_resource type="Texture2D" uid="uid://d2a5bt1hoo7sl" path="res://finishflag.png" id="1_yp4eo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ie4gt"]
+size = Vector2(271, 145)
+
+[node name="finish" type="Area2D" unique_id=1893048392]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=882540472]
+position = Vector2(176.00002, 109)
+scale = Vector2(0.45176637, 0.3987772)
+texture = ExtResource("1_yp4eo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1312091445]
+position = Vector2(182, 102)
+shape = SubResource("RectangleShape2D_ie4gt")

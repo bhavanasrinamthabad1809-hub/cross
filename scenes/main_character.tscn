@@ -3,15 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://dksg3o30gsgtd" path="res://musk dude.png" id="1_nrcqd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hx3la"]
-size = Vector2(106, 145)
+size = Vector2(99.5, 157.5)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=707100644]
+[node name="player" type="CharacterBody2D" unique_id=707100644]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=99259581]
 position = Vector2(-17.0625, 29.937496)
 scale = Vector2(4.1289063, 4.4335938)
 texture = ExtResource("1_nrcqd")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=74829567]
-position = Vector2(-7, 28)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1051780239]
+position = Vector2(-10.250001, 26.749998)
 shape = SubResource("RectangleShape2D_hx3la")
